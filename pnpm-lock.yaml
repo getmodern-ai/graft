@@ -76,8 +76,8 @@ catalogs:
       specifier: ^0.45.3
       version: 0.45.3
     hono:
-      specifier: ^4.13.9
-      version: 4.13.11
+      specifier: ^4.13.26
+      version: 4.13.28
     jose:
       specifier: ^6.2.4
       version: 6.2.12
@@ -208,16 +208,16 @@ importers:
         version: link:../../packages/vault
       '@hono/node-server':
         specifier: ^2.1.1
-        version: 2.1.1(hono@4.13.11)
+        version: 2.1.1(hono@4.13.28)
       drizzle-orm:
         specifier: 'catalog:'
         version: 0.45.3(@opentelemetry/api@1.9.1)(@prisma/client@5.22.0)(@types/pg@8.23.1)(better-sqlite3@12.11.1)(kysely@0.29.5)(pg@8.23.0)
       evlog:
         specifier: ^2.29.0
-        version: 2.29.0(ai@7.0.122(zod@4.6.5))(express@5.2.1)(hono@4.13.11)(react@19.3.0)(vite@8.3.1(@types/node@26.6.3)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.0))
+        version: 2.29.0(ai@7.0.122(zod@4.6.5))(express@5.2.1)(hono@4.13.28)(react@19.3.0)(vite@8.3.1(@types/node@26.6.3)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.0))
       hono:
         specifier: 'catalog:'
-        version: 4.13.11
+        version: 4.13.28
       jose:
         specifier: 'catalog:'
         version: 6.2.12
@@ -655,7 +655,7 @@ importers:
         version: 1.31.0(zod@4.6.5)
       hono:
         specifier: 'catalog:'
-        version: 4.13.11
+        version: 4.13.28
       undici:
         specifier: 'catalog:'
         version: 8.11.2
@@ -671,7 +671,7 @@ importers:
         version: link:../vault
       '@hono/node-server':
         specifier: ^2.1.1
-        version: 2.1.1(hono@4.13.11)
+        version: 2.1.1(hono@4.13.28)
       '@types/node':
         specifier: 'catalog:'
         version: 26.6.3
@@ -720,7 +720,7 @@ importers:
         version: link:../model
       evlog:
         specifier: ^2.27.1
-        version: 2.29.0(ai@7.0.122(zod@4.6.5))(express@5.2.1)(hono@4.13.11)(react@19.3.0)(vite@8.3.1(@types/node@26.6.3)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.0))
+        version: 2.29.0(ai@7.0.122(zod@4.6.5))(express@5.2.1)(hono@4.13.28)(react@19.3.0)(vite@8.3.1(@types/node@26.6.3)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.0))
     devDependencies:
       '@graft/config':
         specifier: workspace:*
@@ -742,7 +742,7 @@ importers:
         version: 16.14.2
       hono:
         specifier: 'catalog:'
-        version: 4.13.11
+        version: 4.13.28
       undici:
         specifier: 'catalog:'
         version: 8.11.2
@@ -896,7 +896,7 @@ importers:
         version: link:../token
       '@hono/node-server':
         specifier: ^2.1.1
-        version: 2.1.3(hono@4.13.11)
+        version: 2.1.3(hono@4.13.28)
       '@types/node':
         specifier: 'catalog:'
         version: 26.6.3
@@ -944,7 +944,7 @@ importers:
         version: link:../toolbox
       '@hono/node-server':
         specifier: ^2.1.1
-        version: 2.1.3(hono@4.13.11)
+        version: 2.1.3(hono@4.13.28)
       '@modelcontextprotocol/sdk':
         specifier: ^1.30.1
         version: 1.31.0(zod@4.6.5)
@@ -3323,6 +3323,7 @@ packages:
   dts-resolver@3.0.0:
     resolution: {integrity: sha512-1T1f+z+4tl9XD+m+0HBgWoL/nm0bOIffyWaUuUSBlFg/86IWvfx+wjNaO/ybU0AJzG9/Mi5hBUgGV6zCmWEN7Q==}
     engines: {node: ^22.18.0 || >=24.0.0}
+    deprecated: 'Deprecated: oxc-resolver now has a built-in .d.ts resolver. Use ResolverFactory#resolveDtsSync from oxc-resolver >= 11.25.0 instead. See https://github.com/sxzz/dts-resolver#migration'
     peerDependencies:
       oxc-resolver: '>=11.0.0'
     peerDependenciesMeta:
@@ -3652,8 +3653,8 @@ packages:
     resolution: {integrity: sha512-T2UbfbBEF32wiepXIsMlTW9+dDYC6wMh/t/vYA4tuOMKqWz/n3vr1NFSxQiyP+zk2mXsoMA/i/7qV6LKut1t1A==}
     engines: {node: '>= 0.4'}
 
-  hono@4.13.11:
-    resolution: {integrity: sha512-/SMX/RQNJn7oNmFwH6DtwDqcrzZU2otm1FD6OJe2cWF6cfy/F8hq0XVBv7xW3FTJshRQwuBnXHDq2kNsdZnshg==}
+  hono@4.13.28:
+    resolution: {integrity: sha512-LasKPaq2ZPkVTAOZj374th7lD1UXJx3Pl6dBmGzMi1KAoLd9JIiRABP8mlA3oKKF5JQmVD3EtBMUjVY6CtCwtw==}
     engines: {node: '>=16.9.0'}
 
   hookable@6.1.1:
@@ -4742,6 +4743,7 @@ packages:
 
   tw-animate-css@1.4.0:
     resolution: {integrity: sha512-7bziOlRqH0hJx80h/3mbicLW7o8qLsH5+RaLR2t+OHM3D0JlWGODQKQ4cxbK7WlvmUxpcj6Kgu6EKqjrGFe3QQ==}
+    deprecated: Versions prior to 1.5.0 are no longer maintained. Please update to version 1.5.0+
 
   type-is@2.1.0:
     resolution: {integrity: sha512-faYHw0anBbc/kWF3zFTEnxSFOAGUX9GFbOBthvDdLsIlEoWOFOtS0zgCiQYwIskL9iGXZL3kAXD8OoZ4GmMATA==}
@@ -5022,12 +5024,15 @@ packages:
 
   yuku-ast@0.9.5:
     resolution: {integrity: sha512-Q8qW8WwQnN5Cm0ZZivdRIfv0sRLTjUq0YumXJkw8CYN1aCdICH9rk4C47/4n6kA5EqDtlj+F608twoTSV2MwdQ==}
+    deprecated: 'Yuku is now one package with one core. Use "yuku" instead: https://yuku.fyi/javascript/. Existing installs keep working but get no more fixes.'
 
   yuku-codegen@0.9.5:
     resolution: {integrity: sha512-zGUVyDpSK4b6c9B0yyxi2P0wujn1XZTbG9dCb7d6gyAoP63EMgyLzUwPUvwxPG5jgYqhlI7w+S3oCyapqGr4PA==}
+    deprecated: 'Yuku is now one package with one core. Use "yuku" instead: https://yuku.fyi/javascript/. Existing installs keep working but get no more fixes.'
 
   yuku-parser@0.9.5:
     resolution: {integrity: sha512-IBnAdNVMswWbJcM7woPluOudectJzFjJ1N8jVRxP9Uq4CIv5hZdBIcdmtRbFDYF/Ph2j2gVup4YJ4N9mh0jYFA==}
+    deprecated: 'Yuku is now one package with one core. Use "yuku" instead: https://yuku.fyi/javascript/. Existing installs keep working but get no more fixes.'
 
   zod-to-json-schema@3.25.2:
     resolution: {integrity: sha512-O/PgfnpT1xKSDeQYSCfRI5Gy3hPf91mKVDuYLUHZJMiDFptvP41MSnWofm8dnCm0256ZNfZIM7DSzuSMAFnjHA==}
@@ -5590,13 +5595,13 @@ snapshots:
 
   '@floating-ui/utils@0.2.12': {}
 
-  '@hono/node-server@2.1.1(hono@4.13.11)':
+  '@hono/node-server@2.1.1(hono@4.13.28)':
     dependencies:
-      hono: 4.13.11
+      hono: 4.13.28
 
-  '@hono/node-server@2.1.3(hono@4.13.11)':
+  '@hono/node-server@2.1.3(hono@4.13.28)':
     dependencies:
-      hono: 4.13.11
+      hono: 4.13.28
 
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:
@@ -5645,7 +5650,7 @@ snapshots:
 
   '@modelcontextprotocol/sdk@1.31.0(zod@3.25.76)':
     dependencies:
-      '@hono/node-server': 2.1.3(hono@4.13.11)
+      '@hono/node-server': 2.1.3(hono@4.13.28)
       ajv: 8.20.0
       ajv-formats: 3.0.1(ajv@8.20.0)
       content-type: 1.0.5
@@ -5655,7 +5660,7 @@ snapshots:
       eventsource-parser: 3.1.1
       express: 5.2.1
       express-rate-limit: 8.7.0(express@5.2.1)
-      hono: 4.13.11
+      hono: 4.13.28
       jose: 6.2.12
       json-schema-typed: 8.0.2
       pkce-challenge: 5.0.1
@@ -5667,7 +5672,7 @@ snapshots:
 
   '@modelcontextprotocol/sdk@1.31.0(zod@4.6.5)':
     dependencies:
-      '@hono/node-server': 2.1.3(hono@4.13.11)
+      '@hono/node-server': 2.1.3(hono@4.13.28)
       ajv: 8.20.0
       ajv-formats: 3.0.1(ajv@8.20.0)
       content-type: 1.0.5
@@ -5677,7 +5682,7 @@ snapshots:
       eventsource-parser: 3.1.1
       express: 5.2.1
       express-rate-limit: 8.7.0(express@5.2.1)
-      hono: 4.13.11
+      hono: 4.13.28
       jose: 6.2.12
       json-schema-typed: 8.0.2
       pkce-challenge: 5.0.1
@@ -6924,11 +6929,11 @@ snapshots:
     dependencies:
       eventsource-parser: 3.1.1
 
-  evlog@2.29.0(ai@7.0.122(zod@4.6.5))(express@5.2.1)(hono@4.13.11)(react@19.3.0)(vite@8.3.1(@types/node@26.6.3)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.0)):
+  evlog@2.29.0(ai@7.0.122(zod@4.6.5))(express@5.2.1)(hono@4.13.28)(react@19.3.0)(vite@8.3.1(@types/node@26.6.3)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.0)):
     optionalDependencies:
       ai: 7.0.122(zod@4.6.5)
       express: 5.2.1
-      hono: 4.13.11
+      hono: 4.13.28
       react: 19.3.0
       vite: 8.3.1(@types/node@26.6.3)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.0)
 
@@ -7146,7 +7151,7 @@ snapshots:
     dependencies:
       function-bind: 1.1.2
 
-  hono@4.13.11: {}
+  hono@4.13.28: {}
 
   hookable@6.1.1: {}
 
