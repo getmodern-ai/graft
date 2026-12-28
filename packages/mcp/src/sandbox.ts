@@ -113,8 +113,9 @@ export async function openAgentSandbox(
     deps.sandboxNamePrefix ?? DEFAULT_SANDBOX_NAME_PREFIX,
     scope.agentId,
   );
-  const { handle } = await deps.sandbox.ensure({ name });
-  await handle.mountToolbox(agentMounts(scope));
+  const mounts = agentMounts(scope);
+  const { handle } = await deps.sandbox.ensure({ name, mounts });
+  await handle.mountToolbox(mounts);
   await seedRunner(deps, handle);
   return handle;
 }

@@ -217,6 +217,33 @@ describe("openAgentSandbox seeds the runner and the skills under a directory nam
     expect(recorded.writes).toHaveLength(1);
   });
 
+  it("tells the backing what it mounts next when it asks for the sandbox, and then mounts it", async () => {
+    fake = createFakeSandboxBackend();
+    const { ensure } = fake;
+    const asked: unknown[] = [];
+    const mounted: unknown[] = [];
+    const backend: SandboxBackend = {
+      ...fake,
+      ensure: async (args) => {
+        asked.push(args.mounts);
+        const { handle, existed } = await ensure(args);
+        const mountToolbox: SandboxHandle["mountToolbox"] = async (mounts) => {
+          mounted.push(mounts);
+          await handle.mountToolbox(mounts);
+        };
+        return { handle: { ...handle, mountToolbox }, existed };
+      },
+    };
+    await openAgentSandbox(depsWith(backend, RUNNER_V1), SCOPE);
+    expect(asked).toEqual([
+      expect.objectContaining({
+        toolboxId: SCOPE.personId,
+        blobs: expect.objectContaining({ agentId: SCOPE.agentId }),
+      }),
+    ]);
+    expect(mounted).toEqual(asked);
+  });
+
   it("an older runner at the fixed path /graft/runner.mjs is left as it is, and the server's lands beside it", async () => {
     const recorded = recordingBackend();
     fake = recorded.fake;

@@ -142,6 +142,11 @@ export type EnsureSandboxArgs = {
   name: string;
   /** A memory bound, where the backing can set one. Advisory: a backing without limits ignores it. */
   memoryMb?: number;
+  /**
+   * What the caller mounts next, for a backing that has to know when it creates the sandbox. A hint:
+   * nothing is mounted by it, `mountToolbox` is still called, and a backing may ignore it.
+   */
+  mounts?: MountToolboxArgs;
 };
 
 export type InstallArgs = {
